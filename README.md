@@ -23,6 +23,7 @@ A simple Java-based Expense Tracker application that helps users manage their da
 
 ## Project Structure
 
+```text
 Expense-Tracker/
 │
 ├── src/
@@ -32,26 +33,3 @@ Expense-Tracker/
 │
 ├── expenses.txt
 └── README.md
-
-## How to Run
-
-1. Open the project in VS Code.
-2. Open the `src` folder.
-3. Run `Main.java`.
-4. Select an option from the menu.
-5. Add, view, search, or delete expenses.
-
-## Example
-
-===== EXPENSE TRACKER =====
-
-1. Add Expense
-2. View Expenses
-3. Show Total Expense
-4. Delete Expense
-5. Search Expense
-6. Exit
-
-## Author
-
-Hariom
